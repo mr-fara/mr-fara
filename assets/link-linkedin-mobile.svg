@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 142 109" width="142" height="109" role="img">
+<title>LinkedIn</title>
+<style>
+@media(prefers-color-scheme:light){[fill="#06131f"]{fill:#f4fbff}[stroke="#06131f"]{stroke:#f4fbff}[stop-color="#06131f"]{stop-color:#f4fbff}[fill="#0c1d2d"]{fill:#e8f4fa}[stroke="#0c1d2d"]{stroke:#e8f4fa}[stop-color="#0c1d2d"]{stop-color:#e8f4fa}[fill="#203c50"]{fill:#bdd8e4}[stroke="#203c50"]{stroke:#bdd8e4}[stop-color="#203c50"]{stop-color:#bdd8e4}[fill="#effaff"]{fill:#092038}[stroke="#effaff"]{stroke:#092038}[stop-color="#effaff"]{stop-color:#092038}[fill="#a3bcd1"]{fill:#3b586a}[stroke="#a3bcd1"]{stroke:#3b586a}[stop-color="#a3bcd1"]{stop-color:#3b586a}[fill="#3aeaff"]{fill:#006c92}[stroke="#3aeaff"]{stroke:#006c92}[stop-color="#3aeaff"]{stop-color:#006c92}[fill="#63ffd0"]{fill:#007761}[stroke="#63ffd0"]{stroke:#007761}[stop-color="#63ffd0"]{stop-color:#007761}[fill="#6b99ff"]{fill:#2457ac}[stroke="#6b99ff"]{stroke:#2457ac}[stop-color="#6b99ff"]{stop-color:#2457ac}[fill="#b29dff"]{fill:#694eb4}[stroke="#b29dff"]{stroke:#694eb4}[stop-color="#b29dff"]{stop-color:#694eb4}[fill="#17445d"]{fill:#aed5e9}[stroke="#17445d"]{stroke:#aed5e9}[stop-color="#17445d"]{stop-color:#aed5e9}.face path{opacity:var(--inv)}}
+text{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+text[font-family]{font-family:Arial,Helvetica,sans-serif}
+.in{animation:appear .48s both}
+@keyframes appear{from{opacity:.14;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.pulse{animation:pulse 3s infinite ease-in-out}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.42}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="140" height="107" rx="15" fill="#06131f" stroke="#203c50" stroke-width="2"/>
+<g transform="translate(54 16) scale(1.4166666666666667)"><path d="M3 3h18v18H3zM7.2 10v7M7.2 7h.1M11.3 10v7m0-4q.3-3 3-3 2.8 0 2.8 3v4" stroke="#3aeaff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><text x="71" y="86" font-size="23" font-weight="600" fill="#effaff" text-anchor="middle">LinkedIn</text>
+</svg>
