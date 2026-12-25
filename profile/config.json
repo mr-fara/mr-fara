@@ -1,0 +1,52 @@
+{
+  "palette": "cyan",
+  "login": "mr-fara",
+  "name": "Farnan Simal",
+  "role": "Application Security & Full-Stack Development",
+  "availability": "Open to full-time roles in Kuwait",
+  "contact": {
+    "Portfolio": "https://farhath.dcreate.cc/",
+    "LinkedIn": "https://www.linkedin.com/in/farnan-simal-667530408/",
+    "GitHub": "https://github.com/mr-fara?tab=repositories",
+    "Email": "mailto:farhath.cybr@gmail.com"
+  },
+  "timeline": [
+    ["2026", "Wrexham University", "First Class BSc (Hons) in Cyber Security"],
+    ["2024–26", "Travel Feeder", "Flight booking, API access controls and support"],
+    ["2023–25", "Pearson Level 5", "Higher National Diploma in Cyber Security"],
+    ["2021–now", "Freelance", "Web development and IT security support"]
+  ],
+  "stack": ["Python", "TypeScript", "JavaScript", "React", "Next.js", "Node.js", "Flask", "MongoDB", "PostgreSQL", "MySQL", "Linux", "Git"],
+  "projects": [
+    {
+      "title": "Security Analyser", "repo": "Security-Analyser", "icon": "shield",
+      "lines": ["Checks links for phishing using a random", "forest model, certificates and DNS records."],
+      "tags": ["Python", "Flask", "scikit-learn"]
+    },
+    {
+      "title": "Aegis AI", "repo": "Agies-AI", "icon": "pulse",
+      "lines": ["Brings security scan findings and reports", "together in one dashboard for review."],
+      "tags": ["TypeScript", "Next.js", "PostgreSQL"]
+    },
+    {
+      "title": "QR Event Check-in", "repo": "event-management", "icon": "qr",
+      "lines": ["Scans tickets with a phone camera and", "flags duplicate check-ins across entrances."],
+      "tags": ["TypeScript", "React", "Node.js"]
+    },
+    {
+      "title": "Finance Monitor", "repo": "finance-monitoring-system", "icon": "bars",
+      "lines": ["Charts income and expenses so people can", "compare their spending with their budget."],
+      "tags": ["TypeScript", "React", "Vite"]
+    },
+    {
+      "title": "Zera Cosmetics", "repo": "zera-cosmetics", "icon": "bag",
+      "lines": ["Lets shoppers search products, save a cart", "and try a simulated checkout."],
+      "tags": ["TypeScript", "React", "Vite"]
+    },
+    {
+      "title": "D-Creates", "repo": "D-Create-latest", "icon": "web",
+      "lines": ["Helps clients estimate website costs and", "send a project enquiry to the agency."],
+      "tags": ["JavaScript", "React", "Tailwind"]
+    }
+  ]
+}
