@@ -1,0 +1,43 @@
+name: Refresh profile
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'profile/**'
+      - '.github/workflows/profile.yml'
+permissions:
+  contents: write
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'mr-fara/mr-fara'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+      - name: Update public GitHub data
+        id: update
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node profile/refresh.mjs
+      - name: Build with the newest complete calendar
+        run: node profile/build.mjs
+      - name: Save changed profile files
+        run: |
+          git add -- README.md assets/ profile/snapshot.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile artwork and GitHub activity"
+          git push
+      - name: Report stale data
+        if: steps.update.outcome == 'failure'
+        run: |
+          echo "::error::The last saved activity snapshot is still in use. Check the data step."
+          exit 1
