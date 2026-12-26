@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mr-fara#js-contribution-activity-description"><picture><source media="(max-width: 720px)" srcset="./assets/year-mobile.svg"><img src="./assets/year.svg" width="100%" alt="95 contributions, 44 active days, longest streak of 7 days over 365 days ending 2026-12-25. 18 public repositories."></picture></a>
+  <a href="https://github.com/mr-fara#js-contribution-activity-description"><picture><source media="(max-width: 720px)" srcset="./assets/year-mobile.svg"><img src="./assets/year.svg" width="100%" alt="95 contributions, 44 active days, longest streak of 7 days over 365 days ending 2026-12-26. 18 public repositories."></picture></a>
 </p>
 
 <p align="center">
